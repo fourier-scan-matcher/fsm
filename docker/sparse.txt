@@ -1,0 +1,13 @@
+/CMakeLists.txt
+/README.md
+/run_experiments_360.sh
+/src/
+/include/
+/datasets/
+/logs/FMT/censi/implm6/100_5_*/errors/position_errors.txt
+/logs/FMT/censi/implm6/100_5_*/errors/orientation_errors.txt
+/logs/FMT/censi/implm6/100_5_*/times/total_times.txt
+/logs/CSM/censi/*/errors/position_errors.txt
+/logs/CSM/censi/*/errors/orientation_errors.txt
+/logs/NDT/censi/*/errors/position_errors.txt
+/logs/NDT/censi/*/errors/orientation_errors.txt
