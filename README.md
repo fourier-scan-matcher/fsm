@@ -92,3 +92,9 @@ Image source: [IEEE](https://ieeexplore.ieee.org/abstract/document/9981228) (p.4
   pages={6968-6975},
   doi={10.1109/IROS47612.2022.9981228}}
 ```
+
+## Licensing
+
+The code of this repository is MIT. See [LICENSE](LICENSE).
+
+The scans under `dataset` are Andrea Censi's. The MIT licence does not cover them.
