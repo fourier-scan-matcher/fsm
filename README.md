@@ -65,6 +65,18 @@ where
 - `R`: Enforcement of a terminal constraint; attempts a recovery if not fulfilled, if true. Set to false for scan-matching
 - `S`: Enforcement of an early gear-up feature, see code for details. Set to false for scan-matching; true for scan--to--map-scan matching
 
+The experiments of the paper used 5 iterations, so `A` is 5 there.
+
+`sm_node` prints a summary of the errors. It can also write the errors of every pair of scans to files under `logs`. For this, define `LOGS` when you build, and create the folders before the run. `sm_node` does not create them, and it gives no message when they are missing. For the example above:
+
+```sh
+cmake -DCMAKE_CXX_FLAGS=-DLOGS ..
+make
+mkdir -p ../logs/FSM/1_2_0.200000_0.786000_0.100000_0.000000_0.000000_0.000000/{poses,errors,trajectories,times,iterations,recoveries,statistics}
+```
+
+The folder is named after the values of `B`, `A`, `E`, `F`, `G`, `H` and the two zeros that follow `H`, in this order. `B` and `A` are whole numbers, and the other values have six decimals.
+
 ## System at a glance
 
 ![System at a glance](https://i.imgur.com/PHIThGJ.png)
